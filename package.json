@@ -1,0 +1,29 @@
+{
+  "name": "task-manager-jwt",
+  "version": "1.0.0",
+  "description": "Sistema de gerenciamento de tarefas com autenticação JWT (HTML, CSS, JS + Node/Express + SQLite).",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "NODE_ENV=development node src/index.js"
+  },
+  "keywords": [
+    "tasks",
+    "jwt",
+    "express",
+    "sqlite",
+    "auth",
+    "crud"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^9.6.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0"
+  }
+}
